@@ -187,10 +187,12 @@ function updateLife() {
 }
 
 
+// Update Canvas
 function draw() {
     let areaH = canvas.height - LINE_THICK - NOTE_SIZE;
 
     // Draw Background
+    ctx.fillStyle = '#FFFFFF';
     ctx.clearRect(0, 0, canvas.width, areaH);
     ctx.fillStyle = '#CCCCCC';
     ctx.fillRect(NOTE_SIZE, 0, NOTE_SIZE, areaH);
@@ -216,9 +218,9 @@ function draw() {
 }
 
 
-// Update Canvas
 function initCanvas() {
     // Draw Background
+    ctx.fillStyle = '#FFFFFF';
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = '#CCCCCC';
     ctx.fillRect(NOTE_SIZE, 0, NOTE_SIZE, canvas.height);
